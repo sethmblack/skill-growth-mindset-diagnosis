@@ -3,8 +3,8 @@ name: growth-mindset-diagnosis
 description: Diagnose fixed vs. growth mindset patterns in individuals, teams, or organizations and provide actionable transformation guidance.
 license: MIT
 metadata:
+  version: 1.0.4124
   author: sethmblack
-  version: 1.0.4123
 repository: https://github.com/sethmblack/paks-skills
 keywords:
 - growth-mindset-diagnosis
